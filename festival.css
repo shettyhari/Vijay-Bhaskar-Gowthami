@@ -1,0 +1,64 @@
+#celebrations[open]{width:min(94%,1020px);background:#410514;box-shadow:0 15px 55px #4f061735,0 0 0 1px #bf8537}
+#celebrations[open] summary{border-radius:22px 22px 0 0;justify-content:center;gap:20px;min-height:62px;padding:12px}
+#celebrations[open] summary strong{font-size:18px}
+.festival{display:grid;grid-template-columns:1fr 1fr}
+.festival section{container-type:inline-size;padding:0;position:relative;overflow:hidden;font:17px/1.5 Georgia}
+.festival .night{background:radial-gradient(ellipse at 50% 29%,#871c30,#4d0214 64%,#320311);color:#fff2d4}
+.lamp,.photo{background:url(festival.webp) center top/100% auto;aspect-ratio:2.04;position:relative;overflow:hidden}
+.lamp{mask-image:linear-gradient(black 65%,transparent)}
+.lamp:after{content:'';position:absolute;top:33%;left:50.5%;translate:-50% -50%;width:33%;aspect-ratio:1;background:radial-gradient(closest-side,#ffcd5888,transparent);mix-blend-mode:screen;animation:glow 1.9s infinite alternate}
+.dateBody{position:relative;margin:-1cqw 5% 0;padding-bottom:6cqw}
+.festival .kicker,.festival .tiles small{font:600 clamp(10px,2.85cqw,13px)/1.6 Georgia;text-transform:uppercase;letter-spacing:.16em;color:#f2cd80}
+.festival h2,.stage h3{font:normal clamp(41px,13cqw,68px)/1.15 v;margin:3cqw 0 0}
+.night h2{color:#ffe7a5;text-shadow:0 2px 12px #37020e}
+.festival p{margin:6px 0;text-wrap:balance}
+.hint,.prompt{font-style:italic;font-size:clamp(15px,4.3cqw,18px)}
+.festival .tiles{gap:4cqw;justify-content:center;margin:6cqw auto 1cqw}
+.tiles>div{width:25%}
+.festival .tiles button{display:grid;place-items:center;width:100%;background:radial-gradient(ellipse at top,#a31b35,#570413);color:#fff0bc;border-radius:50%;outline:1px solid #d69946;outline-offset:3px;border:1px solid #ffe3a0;font:normal 7.3cqw Georgia;box-shadow:0 5px 14px #25000c99,inset 0 0 16px #2a000e77}
+.festival .tiles button:focus-visible{outline:3px solid white}
+.tiles button:disabled{opacity:1;cursor:default}
+.festival .tiles small{margin:12px 0 0}
+#show,#secondcal{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border-radius:40px;border:1px solid #dba84b;color:#ffe6a1;text-decoration:none;margin:10px 0 0;font:16px Georgia;background:#44021970}
+#secondcal{color:#590c18;background:linear-gradient(110deg,#daa44f,#ffefb6,#ebb459)}
+#date{padding-top:6px}
+.filigree{display:flex;align-items:center;justify-content:center;gap:12px;color:#ffdb8b;font-size:26px;margin:6cqw auto 3cqw}
+.filigree:before,.filigree:after{content:"";width:33%;height:1px;background:linear-gradient(90deg,transparent,#d5994e)}
+.filigree:after{rotate:180deg}
+.festival .tel{font:normal 17px/1.45 "Nirmala UI",sans-serif}
+.night .tel{color:#ecc070}
+.festival .prompt{margin-top:12px}
+.festival .paper{width:93%;margin:7cqw auto 0;background:linear-gradient(90deg,#e7bc71,#fff1d0 12%,#fff8e4,#fff1d0 88%,#e7bc71)}
+.paper .kicker{color:#874314}
+.festival .paper:before,.festival .paper:after{background:linear-gradient(#8e5018,#fbdb82 15%,#fff3b8 30%,#c48932 60%,#744110 90%,#dfb562);box-shadow:0 2px 6px #30000c66}
+.roll h3{font:normal 8cqw Georgia;margin-top:6px}.roll small{display:inline;font-size:13px}
+.roll p{font-size:16px}
+#clock{font-size:15px;letter-spacing:.05em}
+#pull{position:relative;display:block;margin:0 auto;width:84px;height:96px}
+#pull svg{height:100%;filter:drop-shadow(0 3px 4px #19000d99);transform-origin:50% 0}
+.festival .sea{background:radial-gradient(ellipse at top,#fffcf1,#fff1d9 70%,#f3d6ae);color:#730e22;padding-block:9%}
+.sea .kicker{color:#904a1b}
+.festival .stage{background:#fffaf0;width:85%;border:1px solid #be8533;outline:1px solid #cf9c51;outline-offset:4px;border-radius:48% 48% 16px 16px / 26% 26% 16px 16px;box-shadow:0 10px 27px #77401929;margin:8cqw auto 10cqw}
+.photo{background-position:center 50%;border-bottom:2px solid #c8953a}
+.stage+.stage .photo{background-position:center bottom}
+.eventText{padding:5cqw 4% 6cqw}
+.eventText .tel{color:#925317;font-size:16px}
+.stage h3{font-size:clamp(32px,10.5cqw,54px);margin:1cqw auto}
+.stage time{display:flex;gap:10px;align-items:center;justify-content:center;font-size:19px;font-weight:bold}
+.stage time:before,.stage time:after{content:'';width:15%;height:1px;background:#cea052}
+.eventText p{font-size:clamp(15px,4cqw,18px);color:#502b1e;margin:10px auto 0;line-height:1.4}
+.hallName{font-size:20px;margin-bottom:14px}
+@media(max-width:850px){
+ #celebrations[open]{width:min(94%,510px)}
+ .festival{display:block}
+ .festival .sea{border-top:4px double #ce8c36}
+}
+@media(prefers-reduced-motion:no-preference){
+ #pull[aria-expanded=false] svg{animation:swing 2.8s ease-in-out infinite alternate}
+ @keyframes swing{from{rotate:-6deg}to{rotate:6deg}}
+ .stage.arrived .photo span{position:absolute;inset:0 49.9% 0 0;background:repeating-linear-gradient(90deg,#460415,#931830 12%,#52071a 24%);border-right:4px double #ffdd92;animation:part 1.15s cubic-bezier(.4,0,.2,1) both}
+ .stage.arrived .photo span+span{inset:0 0 0 49.9%;border-left:4px double #ffdd92;animation-name:partRight}
+ @keyframes part{to{transform:translateX(-102%)}}
+ @keyframes partRight{to{transform:translateX(102%)}}
+}
+.festival .night h2:nth-of-type(2){margin-top:4cqw}
